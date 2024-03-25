@@ -11,7 +11,7 @@
 - Contact Page
 - Buttons
 
-**Hyeju: **
+**Hyeju:**
 - Footer
 
 
