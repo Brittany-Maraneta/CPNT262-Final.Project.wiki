@@ -1,31 +1,28 @@
-# CPNT262- group project
+# CPNT262 - Final Project
 
-## Task: 
+## Tasks: 
 
-**Brandon: **
-
+**Brandon:**
 - Product page
-- navbar
+- Nav Bar
 
 **Brittany:** 
-
-- content page 
-- buttons
+- Home Page
+- Contact Page
+- Buttons
 
 **Hyeju: **
-- about
-- footer
+- Footer
+
 
 ## Concept: 
+E-commerce website for up to 12 Tech products. Text should be black and white. While main page website colors are light and dark green.
 
-Tech stuff with 4-6 products. colors should be black and white. Also text, green beige. 
-Home page will be in Hero section.
-
-Due date:
-
-- componets (nav, buttons and footers: **March 11**
+Team Due dates:
+- components (nav, buttons and footers: **March 11**
 - 80% layout done by March 13-14
 - 100% done and review at March 18.
+- Submission March 27.
 
 
 
